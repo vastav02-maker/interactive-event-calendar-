@@ -1,0 +1,21 @@
+<div class="container">
+
+  <h1>Calendar UI</h1>
+
+  <div class="buttons">
+    <button mat-raised-button color="primary">Monthly</button>
+
+    <button mat-raised-button color="accent">Weekly</button>
+
+    <button mat-raised-button color="warn">Daily</button>
+  </div>
+
+  <mat-grid-list cols="7" rowHeight="100px">
+
+    <mat-grid-tile *ngFor="let day of [].constructor(35); let i = index">
+      Day {{ i + 1 }}
+    </mat-grid-tile>
+
+  </mat-grid-list>
+
+</div>

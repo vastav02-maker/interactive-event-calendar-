@@ -1,0 +1,17 @@
+.container{
+  padding:20px;
+  text-align:center;
+}
+
+.buttons{
+  margin-bottom:20px;
+}
+
+button{
+  margin:10px;
+}
+
+mat-grid-tile{
+  background:#e3f2fd;
+  border:1px solid #ccc;
+}
